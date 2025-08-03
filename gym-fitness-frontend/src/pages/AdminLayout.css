@@ -1,0 +1,28 @@
+.admin-layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  .admin-header {
+    background-color: #343a40;
+    color: white;
+    padding: 1rem;
+  }
+  
+  .admin-nav {
+    margin-top: 0.5rem;
+    display: flex;
+    gap: 1rem;
+  }
+  
+  .admin-nav a {
+    color: #ffc107;
+    text-decoration: none;
+  }
+  
+  .admin-content {
+    padding: 2rem;
+    background-color: #f8f9fa;
+    flex-grow: 1;
+  }
